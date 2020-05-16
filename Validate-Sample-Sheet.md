@@ -4,7 +4,6 @@
 
 ```python
 import pandas as pd
-import numpy as np
 
 csv_in = '2020-05-14_NovaSeq.csv'
 ```
