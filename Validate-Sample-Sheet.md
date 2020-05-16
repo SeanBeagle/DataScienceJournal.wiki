@@ -4,6 +4,7 @@
 
 ```python
 import pandas as pd
+import numpy as np
 
 csv_in = '2020-05-14_NovaSeq.csv'
 ```
@@ -80,12 +81,14 @@ except AssertionError:
 
 
 ```python
-bad_rows = df.iloc[pd.np.where(df['sample-name'].str.startswith(df['sample-name']) == False)]
+bad_rows = df[[row['sample-name'].startswith(row['rawSample-name']) == False 
+               for i, row in df.iterrows()]]                                            
 try:
     assert len(bad_rows) == 0
     print('[PASS] Every sample-name starts with its rawSample-name!')
 except AssertionError:
-    print(f'[FAIL] Found {len(bad_rows)} rows where sample-name does not contain rawSample-name')
+    print(f'[FAIL] Found {len(bad_rows)} rows', 
+          'where sample-name does not contain rawSample-name')
 
 ```
 
@@ -115,7 +118,8 @@ except AssertionError:
 
 
 ```python
-bad_rows = df[df['sample-name'].str.match(r'^[a-zA-Z0-9]+[a-zA-Z0-9\-]+[a-zA-Z0-9]$') == False]
+pattern = r'^[a-zA-Z0-9]+[a-zA-Z0-9\-]+[a-zA-Z0-9]$'
+bad_rows = df[df['sample-name'].str.match(pattern) == False]
 try:
     assert len(bad_rows) == 0
     print('[PASS] All sample names are properly formatted!')
