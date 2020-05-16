@@ -1,4 +1,4 @@
-<center>DataScience Journal</center>
+# DataScience Journal
 ### This wiki contains notes and tutorials on how Python can be used to clean, validate, and analyze data.
 
 
