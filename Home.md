@@ -1,5 +1,5 @@
 # DataScience Journal
-### Notes and tutorials on how I use Python to explore, clean, validate, and analyze data.
+### Notes and tutorials on how I use Python to clean, validate, and analyze data.
 
 
 
