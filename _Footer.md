@@ -1,1 +1,1 @@
-Be sure to visit [www.SeanBeagle.com](https://www.seanbeagle.com)
+Find More Awesomeness at: [www.SeanBeagle.com](https://www.seanbeagle.com)
