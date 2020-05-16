@@ -12,7 +12,8 @@ csv_in = '2020-05-14_NovaSeq.csv'
 
 
 ```python
-# Create a pandas DataFrame from CSV Formatting all data as strings since all data is qualitative
+# Create a pandas DataFrame from CSV 
+# Formatting all data as strings since all data is qualitative
 df = pd.read_csv(csv_in, dtype='str')
 
 # Get rid of the empty "NA" rows that Excel loves to include...
@@ -23,87 +24,18 @@ print(f'Rows:   {len(df)}')
 print(f'Plates: {df.plate.nunique()}\n')
 
 # Preview the first 5 rows
-df[:5]
+print(df[:5])
 ```
 
     Rows:   384
     Plates: 4
     
-
-
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>sample-number</th>
-      <th>plate</th>
-      <th>well</th>
-      <th>rawSample-name</th>
-      <th>sample-name</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>1</td>
-      <td>1</td>
-      <td>A01</td>
-      <td>15-4-SW-2-1</td>
-      <td>15-4-SW-2-1</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td>2</td>
-      <td>1</td>
-      <td>A02</td>
-      <td>15-4-SW-3-2</td>
-      <td>15-4-SW-3-2</td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td>3</td>
-      <td>1</td>
-      <td>A03</td>
-      <td>17-100-SW-A</td>
-      <td>17-100-SW-A-1-1-37</td>
-    </tr>
-    <tr>
-      <th>3</th>
-      <td>4</td>
-      <td>1</td>
-      <td>A04</td>
-      <td>17-100-SW-A</td>
-      <td>17-100-SW-A-1-3-30</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>5</td>
-      <td>1</td>
-      <td>A05</td>
-      <td>17-100-SW-B</td>
-      <td>17-100-SW-B-1-1-30</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
+      sample-number plate well rawSample-name         sample-name
+    0             1     1  A01    15-4-SW-2-1         15-4-SW-2-1
+    1             2     1  A02    15-4-SW-3-2         15-4-SW-3-2
+    2             3     1  A03    17-100-SW-A  17-100-SW-A-1-1-37
+    3             4     1  A04    17-100-SW-A  17-100-SW-A-1-3-30
+    4             5     1  A05    17-100-SW-B  17-100-SW-B-1-1-30
 
 
 ## CHECKING SAMPLE COUNT PER PLATE
@@ -117,7 +49,8 @@ try:
     assert len(bad_plates) == 0
     print(f'[PASS] All {len(plates)} plates have 96 samples!')
 except AssertionError:
-    print(f'[FAIL] Found {len(bad_plates)} of {len(plates)} that do not have 96 samples...')
+    print(f'[FAIL] Found {len(bad_plates)} of {len(plates)}', 
+          f'that do not have 96 samples...')
     print(bad_plates)
 ```
 
@@ -195,6 +128,3 @@ except AssertionError:
 
 
 ## Everything appears to be in order...
-
-
-
