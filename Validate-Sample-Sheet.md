@@ -1,5 +1,5 @@
 
-# VERIFYING AN ILLUMINA SAMPLE SHEET
+# VALIDATING AN ILLUMINA SAMPLE SHEET
 
 
 ```python
@@ -196,9 +196,5 @@ except AssertionError:
 
 ## Everything appears to be in order...
 
-
-```python
-
-```
 
 
