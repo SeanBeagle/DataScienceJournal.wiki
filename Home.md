@@ -1,5 +1,5 @@
 # Data Science Journal
-### This wiki contains notes and tutorials on how Python can be used to clean, validate, and analyze data.
+### This wiki contains notes and tutorials on how Python and SQL can be used to clean, validate, and analyze data.
 
 
 
