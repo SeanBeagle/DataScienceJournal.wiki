@@ -22,7 +22,7 @@ WHERE
 ### **FOLLOW UP:**
 >I think I know the issue. The unique counts of patients across the mac species the actual unique patient asids were 188 but if we just summed the unique patients in each species then that number does equal 198. just some patients are double or even triple counted because they have two or three of the MAC species.
 
-To check this hypothesis we will use the same query as before, however, we will look at unique patients within taxon groups.
+To check this hypothesis we will use the same query as before, however, we will look at unique patients within taxon groups using `GROUP BY` .
 
 ```sql
 SELECT taxon, COUNT(DISTINCT(patient_id)) count 
