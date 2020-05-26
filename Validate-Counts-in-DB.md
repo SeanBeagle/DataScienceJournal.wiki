@@ -17,7 +17,7 @@ WHERE
 ```
 
 ### **ANSWER:** 
-`188` Samples from the Mycobacterium Avium Complex (MAC) and submitted by the CFRDP were identified.
+`188` Samples submitted by the CFRDP that belong to the Mycobacterium Avium Complex (MAC) were identified.
 
 ### **FOLLOW UP:**
 >I think I know the issue. The unique counts of patients across the mac species the actual unique patient asids were 188 but if we just summed the unique patients in each species then that number does equal 198. just some patients are double or even triple counted because they have two or three of the MAC species.
@@ -41,4 +41,4 @@ MINT-MCHIM | 2
 ```
 
 ### **ANSWER:**
-`94+35+68+2 = 199` samples have unique patients when looking within taxon groups.
+`199 (94+35+68+2)` samples have unique patients when looking within taxon groups.
