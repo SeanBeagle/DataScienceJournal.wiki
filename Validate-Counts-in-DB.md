@@ -19,7 +19,26 @@ WHERE
 ### **ANSWER:** 
 `188` Samples from the Mycobacterium Avium Complex (MAC) and submitted by the CFRDP were identified.
 
+### **FOLLOW UP:**
+>I think I know the issue. The unique counts of patients across the mac species the actual unique patient asids were 188 but if we just summed the unique patients in each species then that number does equal 198. just some patients are double or even triple counted because they have two or three of the MAC species.
 
-```python
+To check this hypothesis we will use the same query as before, however, we will look at unique patients within taxon groups.
 
+```sql
+SELECT taxon, COUNT(DISTINCT(patient_id)) count 
+FROM isolate 
+WHERE 
+  taxon IN ('MINT', 'MAV', 'MCHIM', 'MINT-MCHIM') 
+  AND submitted_by='CFRDP' 
+GROUP BY taxon;
+
+taxon      | count
+-----------|------
+MAV        | 94
+MCHIM      | 35
+MINT       | 68
+MINT-MCHIM | 2
 ```
+
+### **ANSWER:**
+`94+35+68+2 = 199` samples have unique patients when looking within taxon groups.
