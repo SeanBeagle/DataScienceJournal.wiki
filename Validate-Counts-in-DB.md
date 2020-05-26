@@ -4,7 +4,7 @@
 
 - We are looking for the `COUNT` of *unique* or `DISTINCT` `patients_id's`
 - The species to include must be translated into a list of their `taxon` identifiers
-- *'CF'* in the question indicates that the samples were `submitted_by` `'CFRDP'`*
+- *'CF'* in the question indicates that the samples were `submitted_by` `'CFRDP'`
 
 ```sql
 SELECT COUNT(DISTINCT(patient_id)) 
