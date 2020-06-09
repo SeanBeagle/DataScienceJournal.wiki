@@ -64,8 +64,8 @@ print(f'Dropping {len(drop)} isolates')
 
 
 ## KEEP ROWS IN ORIGINAL DATAFRAME WHERE...
-- `condition1` : **Sample1** is **not in drop** set.
-- `condition2` : **Sample2** is **not in drop** set.
+- `condition1` : **Species1** is **not in drop** set.
+- `condition2` : **Species2** is **not in drop** set.
 
 
 ```python
