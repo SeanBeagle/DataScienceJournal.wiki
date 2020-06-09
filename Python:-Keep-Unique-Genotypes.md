@@ -1,7 +1,7 @@
 
 
 ```python
-import pandas as pd  # "pd" is convention
+import pandas as pd
 ```
 
 ## CREATE A PANDAS DATAFRAME (`df`) FROM CSV
@@ -9,9 +9,7 @@ import pandas as pd  # "pd" is convention
 
 ```python
 file_in = 'MAV_H87_matrix806.cfonly.nodupdist.20200608.csv'
-
 df = pd.read_csv(file_in)
-
 print(f'{len(df)} records in DataFrame')
 ```
 
