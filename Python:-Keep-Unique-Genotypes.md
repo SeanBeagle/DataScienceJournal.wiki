@@ -1,7 +1,7 @@
 
 
 ```python
-import pandas as pd  # convention is to use the alias 'pd'
+import pandas as pd  # this is convention
 ```
 
 ## CREATE A PANDAS DATAFRAME (`df`) FROM CSV
