@@ -23,7 +23,7 @@ print(f'{len(df)} records in DataFrame')
 - `condition1` : Both samples are from the **same patient**. 
 - `condition2` : **Distance** between samples is **20 or less**.
 
-... **Sort** in ascending order **by distance**
+... **sort** DataFrame in ascending order **by distance**
 
 
 ```python
