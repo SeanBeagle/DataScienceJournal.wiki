@@ -34,7 +34,7 @@ duplicates = df[condition1 & condition2].sort_values(by=['Dist'])
 
 ## CATEGORIZE ISOLATES AS `keep` OR `drop`
 - **IF** one isolate is in `keep` **THEN** drop the other
-- **ELSE IF** one isolate is in `drop` **THEN** drop the other
+- **ELSE IF** one isolate is in `drop` **THEN** also *drop* the other
 - **ELSE** neither isolate is in `keep` or `drop` **SO** keep the first and drop the other
 
 
