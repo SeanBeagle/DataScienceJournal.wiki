@@ -1,7 +1,7 @@
 
 
 ```python
-import pandas as pd  # this is convention
+import pandas as pd  # "pd" is convention
 ```
 
 ## CREATE A PANDAS DATAFRAME (`df`) FROM CSV
