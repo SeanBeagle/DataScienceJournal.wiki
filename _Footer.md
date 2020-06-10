@@ -1,1 +1,1 @@
-### Check Out My Portfolio at [www.SeanBeagle.com](https://www.seanbeagle.com)
+### Check Out My Website at [www.SeanBeagle.com](https://www.seanbeagle.com)
