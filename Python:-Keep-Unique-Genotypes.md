@@ -52,7 +52,7 @@ for i, row in duplicates.iterrows():
         keep.add(row['Species1'])
         drop.add(row['Species2'])
         
-unique_isolates = dupes['Species1'].append(dupes['Species2']).unique()
+unique_isolates = duplicates['Species1'].append(duplicates['Species2']).unique()
 print(f"Found    {len(unique_isolates)} unique isolates")
 print(f'Keeping  {len(keep)} isolates')
 print(f'Dropping {len(drop)} isolates')
