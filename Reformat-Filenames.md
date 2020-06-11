@@ -42,10 +42,4 @@ else:
     print('PASS: You did it!')
 ```
 
-    PASS: You did it!
 
-
-
-```python
-
-```
