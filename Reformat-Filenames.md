@@ -18,6 +18,8 @@
 
 ```python
 def rename(filename):
+    # Your code goes here
+    return filename
 
 
 old = ['18_260_SW_C_1_4_30_S75_R2_001.fastq.gz',
