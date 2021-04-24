@@ -1,11 +1,11 @@
 
 # **RENAME FILES TO MATCH EXPECTED CONVENTION**
-## We are expecting this filenaming convention:
+## We are expecting this filename convention:
 #### `sampleName` _ `sampleNumber` _ `readNumber` _ `001`.fastq.gz
 > #### 18-260-SW-C-1-4-30_S75_R2_001.fastq.gz
 
 ## The Problem
-#### If underscores are used in the sampleName, it throws off the pipeline, which is expecting to split on underscore and assign `sample_name` as the first item and `sample_number` as the second. **All of our underscores were converted to underscores!**
+#### If underscores are used in the `sampleName`, it throws off the pipeline, which is expecting to split on underscore and assign `sample_name` as the first item and `sample_number` as the second. **All of our hyphens were converted to underscores!**
 > #### 18_260_SW_C_1_4_30_S75_R2_001.fastq.gz
 
 **HINT:** Although the files have extra underscores, they all end with _`sampleName`_`readNumber`_001.fastq.gz 
