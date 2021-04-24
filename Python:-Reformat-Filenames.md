@@ -1,7 +1,7 @@
 
 # **RENAME FILES TO MATCH EXPECTED CONVENTION**
 ## We are expecting this filename convention:
-`<sampleName>`\_`<sampleNumber>`_`<readNumber>`\_`001`.fastq.gz
+`<sampleName>`\_`<sampleNumber>`_`<readNumber>`\_001.fastq.gz
 > #### 18-260-SW-C-1-4-30_S75_R2_001.fastq.gz
 
 ## The Problem
